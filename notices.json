@@ -1,1 +1,25 @@
-{"endpoint":"https://script.google.com/macros/s/AKfycbzql348s2e3anU3jP8F3JjhAtNLulHFd0ggJUiT7JFd3qOHohtABJGktVdUjICy96qYdg/exec","notices":[]}
+{
+ "endpoint": "https://script.google.com/macros/s/AKfycbzql348s2e3anU3jP8F3JjhAtNLulHFd0ggJUiT7JFd3qOHohtABJGktVdUjICy96qYdg/exec",
+ "notices": [
+  {
+   "id": "windows-feedback-1.7",
+   "date": "2026-12-09",
+   "platform": "windows",
+   "minVersion": "1.7.0",
+   "title": {
+    "ja": "Windows でお使いの方へ — 小さなことでも聞かせてください",
+    "en": "To everyone on Windows — tell us anything, even small things",
+    "es": "Para quienes usan Windows: cuéntanos lo que sea, aunque sea pequeño",
+    "ko": "Windows에서 사용하시는 분께 — 사소한 것도 들려주세요",
+    "zh-Hans": "致 Windows 用户——哪怕是小事，也请告诉我们"
+   },
+   "body": {
+    "ja": "Beatpaper を使ってくださって、ありがとうございます。\n\n正直にお伝えすると、Windows 版はまだ実際の Windows のパソコンで十分に試せていません。動かない・表示が崩れる・重い、といったことがあれば、ぜひ教えてください。すぐに直します。\n\nSettings →「お問い合わせ」から、アプリの中でそのまま送れます。不具合だけでなく、「ここが好き」「こんな壁紙がほしい」といった感想や、ちょっとした雑談でも大歓迎です。ひとこと届くだけで、次のアップデートが良くなります。",
+    "en": "Thank you for using Beatpaper.\n\nTo be honest, the Windows version hasn't been tested enough on real Windows PCs yet. If something doesn't work, looks broken or feels slow, please tell us — we'll fix it quickly.\n\nYou can write to us right inside the app: Settings → Contact. It doesn't have to be a bug. What you like, a wallpaper you wish existed, or just saying hi — all welcome. Even one line makes the next update better.",
+    "es": "Gracias por usar Beatpaper.\n\nSiendo sinceros, la versión de Windows todavía no se ha probado lo suficiente en PC reales con Windows. Si algo no funciona, se ve mal o va lento, cuéntanoslo: lo arreglaremos enseguida.\n\nPuedes escribirnos desde la propia app: Settings → Contacto. No tiene que ser un error. Lo que te gusta, un fondo que te gustaría tener o simplemente un saludo: todo es bienvenido. Una sola línea mejora la próxima actualización.",
+    "ko": "Beatpaper를 사용해 주셔서 감사합니다.\n\n솔직히 말씀드리면, Windows 버전은 아직 실제 Windows PC에서 충분히 테스트하지 못했습니다. 작동하지 않거나, 화면이 깨지거나, 무겁게 느껴지는 점이 있다면 꼭 알려 주세요. 바로 고치겠습니다.\n\nSettings → 문의에서 앱 안에서 바로 보낼 수 있습니다. 버그가 아니어도 좋습니다. 마음에 드는 점, 원하는 배경화면, 가벼운 인사까지 모두 환영합니다. 한마디만으로도 다음 업데이트가 더 좋아집니다.",
+    "zh-Hans": "感谢你使用 Beatpaper。\n\n坦白说，Windows 版还没有在真实的 Windows 电脑上充分测试。如果有无法运行、显示错乱或卡顿的情况，请一定告诉我们，我们会尽快修复。\n\n在应用内的 Settings → 联系我们 就能直接发送。不一定是问题反馈：喜欢的地方、想要的壁纸，或者只是打个招呼，都非常欢迎。哪怕一句话，也能让下一次更新变得更好。"
+   }
+  }
+ ]
+}
