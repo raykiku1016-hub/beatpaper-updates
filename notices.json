@@ -2,6 +2,35 @@
  "endpoint": "https://script.google.com/macros/s/AKfycbzql348s2e3anU3jP8F3JjhAtNLulHFd0ggJUiT7JFd3qOHohtABJGktVdUjICy96qYdg/exec",
  "notices": [
   {
+   "id": "windows-store",
+   "date": "2026-12-18",
+   "until": "2027-01-05",
+   "platform": "windows",
+   "minVersion": "1.7.0",
+   "link": "https://apps.microsoft.com/detail/9MZ2H8638F0R",
+   "title": {
+    "ja": "Beatpaper が Microsoft Store に出ました",
+    "en": "Beatpaper is now on the Microsoft Store",
+    "es": "Beatpaper ya está en Microsoft Store",
+    "ko": "Beatpaper가 Microsoft Store에 나왔어요",
+    "zh-Hans": "Beatpaper 已上架 Microsoft Store"
+   },
+   "body": {
+    "ja": "Windows 版を Microsoft Store から入れられるようになりました。Store 版は入れる時に警告が出ず、新しい版にも Store が自動でしてくれます。\n\nいま使っている Beatpaper は、このままで大丈夫です。お友だちに勧める時は、Store のリンクを送るのがいちばん簡単です。Pro のキーは Store 版でも同じように貼れます。\n\n気に入っていただけたら、Store で星をつけてもらえるとうれしいです。",
+    "en": "You can now get the Windows version from the Microsoft Store. The Store version installs with no warning, and the Store keeps it up to date for you.\n\nThe Beatpaper you have now is fine as it is. If you tell a friend about it, the Store link is the easiest way in. Your Pro key works the same way in the Store version.\n\nIf you like Beatpaper, a rating on the Store would mean a lot.",
+    "es": "Ya puedes instalar la versión de Windows desde Microsoft Store. La versión de la Store se instala sin avisos y la Store la mantiene actualizada.\n\nEl Beatpaper que ya tienes sigue sirviendo tal cual. Si se lo recomiendas a alguien, el enlace de la Store es lo más fácil. Tu clave Pro funciona igual en la versión de la Store.\n\nSi te gusta Beatpaper, una valoración en la Store nos ayudaría muchísimo.",
+    "ko": "이제 Windows 버전을 Microsoft Store에서 설치할 수 있어요. Store 버전은 설치할 때 경고가 뜨지 않고, 새 버전으로도 Store가 알아서 업데이트해 줘요.\n\n지금 쓰고 계신 Beatpaper는 그대로 쓰셔도 괜찮아요. 친구에게 추천할 때는 Store 링크를 보내는 게 가장 간단해요. Pro 키는 Store 버전에서도 똑같이 붙여 넣으면 돼요.\n\n마음에 드셨다면 Store에서 별점을 남겨 주시면 정말 기쁠 거예요.",
+    "zh-Hans": "现在可以从 Microsoft Store 安装 Windows 版了。Store 版安装时不会出现警告，之后也会由 Store 自动更新。\n\n你现在使用的 Beatpaper 继续用就好。推荐给朋友时，发送 Store 链接是最简单的方式。Pro 密钥在 Store 版中也一样粘贴即可。\n\n如果喜欢 Beatpaper，欢迎在 Store 给我们打个分。"
+   },
+   "linkLabel": {
+    "ja": "Store のページを開く",
+    "en": "Open the Store page",
+    "es": "Abrir la página de la Store",
+    "ko": "Store 페이지 열기",
+    "zh-Hans": "打开 Store 页面"
+   }
+  },
+  {
    "id": "thanks-first-downloads",
    "date": "2026-12-10",
    "minVersion": "1.8.1",
