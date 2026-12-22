@@ -2,6 +2,26 @@
  "endpoint": "https://script.google.com/macros/s/AKfycbzql348s2e3anU3jP8F3JjhAtNLulHFd0ggJUiT7JFd3qOHohtABJGktVdUjICy96qYdg/exec",
  "notices": [
   {
+   "id": "privacy-website-counts",
+   "date": "2026-12-22",
+   "until": "2027-01-31",
+   "link": "https://raykiku1016-hub.github.io/beatpaper/privacy/",
+   "title": {
+    "ja": "プライバシーのページを直しました（サイトの分だけ）",
+    "en": "Our privacy page has a small update (website only)",
+    "es": "Pequeño cambio en la página de privacidad (solo el sitio web)",
+    "ko": "개인정보 안내를 조금 고쳤어요 (웹사이트만)",
+    "zh-Hans": "隐私说明有小更新（仅限网站）"
+   },
+   "body": {
+    "ja": "Beatpaper の紹介サイトで、来た人の数と押されたボタンの数を、合計だけで数えるようにします。クッキーは使わず、個人を見分ける情報は残しません。\n\nアプリが送るものは、何も変わりません。",
+    "en": "We are starting to count visits and button clicks on the Beatpaper website, as totals only. No cookies, and nothing that identifies you is kept.\n\nNothing changes in what the app sends.",
+    "es": "Empezamos a contar las visitas y los clics en los botones del sitio web de Beatpaper, solo como totales. Sin cookies, y no guardamos nada que te identifique.\n\nLo que envía la app no cambia.",
+    "ko": "Beatpaper 웹사이트의 방문 수와 버튼 클릭 수를 합계로만 세기 시작합니다. 쿠키를 쓰지 않으며, 개인을 알아볼 수 있는 정보는 남기지 않습니다.\n\n앱이 보내는 내용은 바뀌지 않습니다.",
+    "zh-Hans": "我们开始统计 Beatpaper 网站的访问次数和按钮点击次数，只记录总数。不使用 Cookie，也不保留任何能识别您身份的信息。\n\n应用发送的内容没有任何变化。"
+   }
+  },
+  {
    "id": "windows-store",
    "date": "2026-12-18",
    "until": "2027-01-05",
