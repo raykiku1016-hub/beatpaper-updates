@@ -2,6 +2,106 @@
  "endpoint": "https://script.google.com/macros/s/AKfycbzql348s2e3anU3jP8F3JjhAtNLulHFd0ggJUiT7JFd3qOHohtABJGktVdUjICy96qYdg/exec",
  "notices": [
   {
+   "id": "newyear-2027-sale",
+   "date": "2026-12-26",
+   "until": "2027-01-10",
+   "for": "free",
+   "kind": "sale",
+   "to": {
+    "firstRun": {
+     "from": "2020-01-01",
+     "to": "2026-12-25T15:00:00Z"
+    }
+   },
+   "link": "https://raykiku.gumroad.com/l/vhohm/NEWYEAR2027?utm_source=notice&utm_campaign=newyear2027",
+   "linkLabel": {
+    "ja": "セールの値段を見る",
+    "en": "See the sale price",
+    "es": "Ver el precio de oferta",
+    "ko": "세일 가격 보기",
+    "zh-Hans": "查看优惠价"
+   },
+   "title": {
+    "ja": "年末年始のセール：Beatpaper Pro が 1 月 10 日まで 30% 引き",
+    "en": "New Year sale: Beatpaper Pro is 30% off until January 10",
+    "es": "Oferta de Año Nuevo: Beatpaper Pro con un 30 % de descuento hasta el 10 de enero",
+    "ko": "새해 세일: Beatpaper Pro, 1월 10일까지 30% 할인",
+    "zh-Hans": "新年优惠：Beatpaper Pro 七折，截至 1 月 10 日"
+   },
+   "body": {
+    "ja": "12 月 26 日から 1 月 10 日まで、Beatpaper Pro を $3.49 にしています（いつもは $4.99）。1 回払いで、サブスクではありません。アプリのアップデートを含みます。新しいコレクションは別売りです。\n\n終わりは 2027 年 1 月 10 日 23:59（日本時間）です。1 月 11 日から、Pro は $9.99 になります。すでに Pro の方は、何も変わりません。\n\nBusiness ライセンス（$29）も、この期間は 30% 引きです。セールの値段で買う時は、下の「セールの値段を見る」から開いてください。アプリの中の購入画面には、このセールは入りません。はじめての方への割引とは、重ねて使えません。国によっては、お会計で税が足されます。",
+    "en": "From December 26 to January 10, Beatpaper Pro is $3.49 instead of the usual $4.99. It's one payment, no subscription. App updates are included; new collections are sold separately.\n\nThe sale ends on January 10, 2027 at 11:59 pm Japan time (9:59 am in New York, 2:59 pm in London). From January 11, Beatpaper Pro will be $9.99. If you already have Pro, nothing changes for you.\n\nThe Business license ($29) is also 30% off during the sale. To get the sale price, use “See the sale price” below. The purchase screen inside the app doesn't include this sale. It can't be combined with the welcome discount. Depending on your country, tax may be added at checkout.",
+    "es": "Del 26 de diciembre al 10 de enero, Beatpaper Pro cuesta $3.49 en lugar de los $4.99 habituales. Es un pago único, sin suscripción. Las actualizaciones de la app están incluidas; las colecciones nuevas se venden por separado.\n\nLa oferta termina el 10 de enero de 2027 a las 23:59, hora de Japón (9:59 en Nueva York, 14:59 en Londres). A partir del 11 de enero, Beatpaper Pro costará $9.99. Si ya tienes Pro, no cambia nada para ti.\n\nLa licencia Business ($29) también tiene un 30 % de descuento durante la oferta. Para comprar al precio de oferta, usa «Ver el precio de oferta» aquí abajo. La pantalla de compra dentro de la app no incluye esta oferta. No se puede combinar con el descuento de bienvenida. Según tu país, pueden añadirse impuestos al pagar.",
+    "ko": "12월 26일부터 1월 10일까지 Beatpaper Pro를 $3.49에 판매합니다(평소 $4.99). 한 번만 결제하면 되고, 구독이 아닙니다. 앱 업데이트는 포함되며, 새 컬렉션은 따로 판매합니다.\n\n세일은 2027년 1월 10일 23:59(일본 시간, 한국 시간과 같습니다)에 끝납니다. 1월 11일부터 Beatpaper Pro는 $9.99가 됩니다. 이미 Pro를 쓰고 계신 분은 달라지는 것이 없습니다.\n\nBusiness 라이선스($29)도 이 기간에는 30% 할인됩니다. 세일 가격으로 사려면 아래의 ‘세일 가격 보기’를 눌러 주세요. 앱 안의 구매 화면에는 이 세일이 적용되지 않습니다. 처음 오신 분을 위한 할인과는 함께 쓸 수 없습니다. 나라에 따라 결제할 때 세금이 더해질 수 있습니다.",
+    "zh-Hans": "12 月 26 日至 1 月 10 日，Beatpaper Pro 售价 $3.49（平时 $4.99）。一次付款，不是订阅。包含应用更新；新的系列需另行购买。\n\n优惠于 2027 年 1 月 10 日 23:59（日本时间，即北京时间 22:59）结束。从 1 月 11 日起，Beatpaper Pro 的价格为 $9.99。已经拥有 Pro 的用户不受任何影响。\n\nBusiness 许可（$29）在优惠期间同样七折。如需以优惠价购买，请点击下方的“查看优惠价”。应用内的购买页面不包含此优惠。不能与新用户折扣同时使用。部分国家或地区在结账时会加收税款。"
+   }
+  },
+  {
+   "id": "newyear-2027-sale-new",
+   "date": "2027-01-02",
+   "until": "2027-01-10",
+   "for": "free",
+   "kind": "sale",
+   "minVersion": "1.8.1",
+   "to": {
+    "firstRun": {
+     "from": "2026-12-25T15:00:00Z",
+     "to": "2027-01-03T15:00:00Z"
+    }
+   },
+   "link": "https://raykiku.gumroad.com/l/vhohm/NEWYEAR2027?utm_source=notice&utm_campaign=newyear2027",
+   "linkLabel": {
+    "ja": "セールの値段を見る",
+    "en": "See the sale price",
+    "es": "Ver el precio de oferta",
+    "ko": "세일 가격 보기",
+    "zh-Hans": "查看优惠价"
+   },
+   "title": {
+    "ja": "年末年始のセール：Beatpaper Pro が 1 月 10 日まで 30% 引き",
+    "en": "New Year sale: Beatpaper Pro is 30% off until January 10",
+    "es": "Oferta de Año Nuevo: Beatpaper Pro con un 30 % de descuento hasta el 10 de enero",
+    "ko": "새해 세일: Beatpaper Pro, 1월 10일까지 30% 할인",
+    "zh-Hans": "新年优惠：Beatpaper Pro 七折，截至 1 月 10 日"
+   },
+   "body": {
+    "ja": "12 月 26 日から 1 月 10 日まで、Beatpaper Pro を $3.49 にしています（いつもは $4.99）。1 回払いで、サブスクではありません。アプリのアップデートを含みます。新しいコレクションは別売りです。\n\n終わりは 2027 年 1 月 10 日 23:59（日本時間）です。1 月 11 日から、Pro は $9.99 になります。すでに Pro の方は、何も変わりません。\n\nBusiness ライセンス（$29）も、この期間は 30% 引きです。セールの値段で買う時は、下の「セールの値段を見る」から開いてください。アプリの中の購入画面には、このセールは入りません。はじめての方への割引とは、重ねて使えません。国によっては、お会計で税が足されます。",
+    "en": "From December 26 to January 10, Beatpaper Pro is $3.49 instead of the usual $4.99. It's one payment, no subscription. App updates are included; new collections are sold separately.\n\nThe sale ends on January 10, 2027 at 11:59 pm Japan time (9:59 am in New York, 2:59 pm in London). From January 11, Beatpaper Pro will be $9.99. If you already have Pro, nothing changes for you.\n\nThe Business license ($29) is also 30% off during the sale. To get the sale price, use “See the sale price” below. The purchase screen inside the app doesn't include this sale. It can't be combined with the welcome discount. Depending on your country, tax may be added at checkout.",
+    "es": "Del 26 de diciembre al 10 de enero, Beatpaper Pro cuesta $3.49 en lugar de los $4.99 habituales. Es un pago único, sin suscripción. Las actualizaciones de la app están incluidas; las colecciones nuevas se venden por separado.\n\nLa oferta termina el 10 de enero de 2027 a las 23:59, hora de Japón (9:59 en Nueva York, 14:59 en Londres). A partir del 11 de enero, Beatpaper Pro costará $9.99. Si ya tienes Pro, no cambia nada para ti.\n\nLa licencia Business ($29) también tiene un 30 % de descuento durante la oferta. Para comprar al precio de oferta, usa «Ver el precio de oferta» aquí abajo. La pantalla de compra dentro de la app no incluye esta oferta. No se puede combinar con el descuento de bienvenida. Según tu país, pueden añadirse impuestos al pagar.",
+    "ko": "12월 26일부터 1월 10일까지 Beatpaper Pro를 $3.49에 판매합니다(평소 $4.99). 한 번만 결제하면 되고, 구독이 아닙니다. 앱 업데이트는 포함되며, 새 컬렉션은 따로 판매합니다.\n\n세일은 2027년 1월 10일 23:59(일본 시간, 한국 시간과 같습니다)에 끝납니다. 1월 11일부터 Beatpaper Pro는 $9.99가 됩니다. 이미 Pro를 쓰고 계신 분은 달라지는 것이 없습니다.\n\nBusiness 라이선스($29)도 이 기간에는 30% 할인됩니다. 세일 가격으로 사려면 아래의 ‘세일 가격 보기’를 눌러 주세요. 앱 안의 구매 화면에는 이 세일이 적용되지 않습니다. 처음 오신 분을 위한 할인과는 함께 쓸 수 없습니다. 나라에 따라 결제할 때 세금이 더해질 수 있습니다.",
+    "zh-Hans": "12 月 26 日至 1 月 10 日，Beatpaper Pro 售价 $3.49（平时 $4.99）。一次付款，不是订阅。包含应用更新；新的系列需另行购买。\n\n优惠于 2027 年 1 月 10 日 23:59（日本时间，即北京时间 22:59）结束。从 1 月 11 日起，Beatpaper Pro 的价格为 $9.99。已经拥有 Pro 的用户不受任何影响。\n\nBusiness 许可（$29）在优惠期间同样七折。如需以优惠价购买，请点击下方的“查看优惠价”。应用内的购买页面不包含此优惠。不能与新用户折扣同时使用。部分国家或地区在结账时会加收税款。"
+   }
+  },
+  {
+   "id": "newyear-2027-lastday",
+   "date": "2027-01-09",
+   "until": "2027-01-10",
+   "for": "free",
+   "kind": "sale",
+   "link": "https://raykiku.gumroad.com/l/vhohm/NEWYEAR2027?utm_source=notice&utm_campaign=newyear2027",
+   "linkLabel": {
+    "ja": "セールの値段を見る",
+    "en": "See the sale price",
+    "es": "Ver el precio de oferta",
+    "ko": "세일 가격 보기",
+    "zh-Hans": "查看优惠价"
+   },
+   "title": {
+    "ja": "年末年始のセールは 1 月 10 日に終わります",
+    "en": "The New Year sale ends on January 10",
+    "es": "La oferta de Año Nuevo termina el 10 de enero",
+    "ko": "새해 세일은 1월 10일에 끝납니다",
+    "zh-Hans": "新年优惠将于 1 月 10 日结束"
+   },
+   "body": {
+    "ja": "Beatpaper Pro を $3.49（いつもは $4.99）で買えるのは、2027 年 1 月 10 日 23:59（日本時間）までです。1 月 11 日から、Pro は $9.99 になります。\n\n1 回払いで、サブスクではありません。アプリのアップデートを含みます。新しいコレクションは別売りです。\n\nセールの値段で買う時は、下の「セールの値段を見る」から開いてください。アプリの中の購入画面には、このセールは入りません。はじめての方への割引とは、重ねて使えません。国によっては、お会計で税が足されます。",
+    "en": "Beatpaper Pro is $3.49 (usually $4.99) until January 10, 2027 at 11:59 pm Japan time (9:59 am in New York, 2:59 pm in London). From January 11, Pro will be $9.99.\n\nIt's one payment, no subscription. App updates are included; new collections are sold separately.\n\nTo get the sale price, use “See the sale price” below. The purchase screen inside the app doesn't include this sale. It can't be combined with the welcome discount. Depending on your country, tax may be added at checkout.",
+    "es": "Beatpaper Pro cuesta $3.49 (normalmente $4.99) hasta el 10 de enero de 2027 a las 23:59, hora de Japón (9:59 en Nueva York, 14:59 en Londres). A partir del 11 de enero, Pro costará $9.99.\n\nEs un pago único, sin suscripción. Las actualizaciones de la app están incluidas; las colecciones nuevas se venden por separado.\n\nPara comprar al precio de oferta, usa «Ver el precio de oferta» aquí abajo. La pantalla de compra dentro de la app no incluye esta oferta. No se puede combinar con el descuento de bienvenida. Según tu país, pueden añadirse impuestos al pagar.",
+    "ko": "Beatpaper Pro를 $3.49(평소 $4.99)에 살 수 있는 것은 2027년 1월 10일 23:59(일본 시간, 한국 시간과 같습니다)까지입니다. 1월 11일부터 Pro는 $9.99가 됩니다.\n\n한 번만 결제하면 되고, 구독이 아닙니다. 앱 업데이트는 포함되며, 새 컬렉션은 따로 판매합니다.\n\n세일 가격으로 사려면 아래의 ‘세일 가격 보기’를 눌러 주세요. 앱 안의 구매 화면에는 이 세일이 적용되지 않습니다. 처음 오신 분을 위한 할인과는 함께 쓸 수 없습니다. 나라에 따라 결제할 때 세금이 더해질 수 있습니다.",
+    "zh-Hans": "Beatpaper Pro 售价 $3.49（平时 $4.99）的优惠将于 2027 年 1 月 10 日 23:59（日本时间，即北京时间 22:59）结束。从 1 月 11 日起，Pro 的价格为 $9.99。\n\n一次付款，不是订阅。包含应用更新；新的系列需另行购买。\n\n如需以优惠价购买，请点击下方的“查看优惠价”。应用内的购买页面不包含此优惠。不能与新用户折扣同时使用。部分国家或地区在结账时会加收税款。"
+   }
+  },
+  {
    "id": "privacy-website-counts",
    "date": "2026-12-22",
    "until": "2027-01-31",
@@ -94,7 +194,8 @@
     "es": "Gracias por usar Beatpaper.\n\nSiendo sinceros, la versión de Windows todavía no se ha probado lo suficiente en PC reales con Windows. Si algo no funciona, se ve mal o va lento, cuéntanoslo: lo arreglaremos enseguida.\n\nPuedes escribirnos desde la propia app: Settings → Contacto. No tiene que ser un error. Lo que te gusta, un fondo que te gustaría tener o simplemente un saludo: todo es bienvenido. Una sola línea mejora la próxima actualización.",
     "ko": "Beatpaper를 사용해 주셔서 감사합니다.\n\n솔직히 말씀드리면, Windows 버전은 아직 실제 Windows PC에서 충분히 테스트하지 못했습니다. 작동하지 않거나, 화면이 깨지거나, 무겁게 느껴지는 점이 있다면 꼭 알려 주세요. 바로 고치겠습니다.\n\nSettings → 문의에서 앱 안에서 바로 보낼 수 있습니다. 버그가 아니어도 좋습니다. 마음에 드는 점, 원하는 배경화면, 가벼운 인사까지 모두 환영합니다. 한마디만으로도 다음 업데이트가 더 좋아집니다.",
     "zh-Hans": "感谢你使用 Beatpaper。\n\n坦白说，Windows 版还没有在真实的 Windows 电脑上充分测试。如果有无法运行、显示错乱或卡顿的情况，请一定告诉我们，我们会尽快修复。\n\n在应用内的 Settings → 联系我们 就能直接发送。不一定是问题反馈：喜欢的地方、想要的壁纸，或者只是打个招呼，都非常欢迎。哪怕一句话，也能让下一次更新变得更好。"
-   }
+   },
+   "until": "2026-12-25"
   }
  ]
 }
