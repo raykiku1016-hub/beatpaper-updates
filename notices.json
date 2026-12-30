@@ -2,6 +2,73 @@
  "endpoint": "https://script.google.com/macros/s/AKfycbzql348s2e3anU3jP8F3JjhAtNLulHFd0ggJUiT7JFd3qOHohtABJGktVdUjICy96qYdg/exec",
  "notices": [
   {
+   "id": "collection-02",
+   "date": "2026-12-30",
+   "until": "2027-01-06",
+   "for": "all",
+   "kind": "letter",
+   "minVersion": "1.10.0",
+   "title": {
+    "ja": "Low Res — 今年最後のショーが開きました",
+    "en": "Low Res — the last show of the year is open",
+    "es": "Low Res: el último show del año ya está abierto",
+    "ko": "Low Res — 올해 마지막 쇼가 열렸습니다",
+    "zh-Hans": "Low Res——今年最后一场大秀开幕"
+   },
+   "body": {
+    "ja": "眠らない街を、少ない色のドットで。10 のルックが、曲に合わせて灯ります。\n\n1 月 6 日 23:59（日本時間）まで、10 ルックとも、だれでも使えます。Back Door は、そのあともずっと無料です。\n\n気に入った 1 枚が見つかりますように。今年も Beatpaper を使ってくださって、ありがとうございました。\n\nプライバシーの説明を、実際に届く物に合わせてくわしくしました（お問い合わせの時に届く、OS・無料か Pro か・日時も書きました）。アプリが送る物は変わっていません。",
+    "en": "A city that never sleeps, drawn in dots with a handful of colors. Ten looks that light up with your music.\n\nAll ten are open to everyone until January 6, 23:59 Japan time. Back Door stays free after that.\n\nWe hope one of them feels like yours. Thank you for spending this year with Beatpaper.\n\nWe've made our privacy page more detailed, so it matches exactly what we receive, including the OS, Free or Pro status, and time that come with a support message. What the app sends hasn't changed.",
+    "es": "Una ciudad que no duerme, dibujada con puntos y unos pocos colores. Diez looks que se encienden con tu música.\n\nLos diez están abiertos para todos hasta el 6 de enero a las 23:59, hora de Japón. Back Door seguirá siendo gratis después.\n\nOjalá encuentres el tuyo. Gracias por pasar este año con Beatpaper.\n\nHemos detallado más la página de privacidad para que refleje exactamente lo que recibimos, incluidos el sistema, si usas la versión gratuita o Pro y la hora que llegan con un mensaje de soporte. Lo que envía la app no ha cambiado.",
+    "ko": "잠들지 않는 도시를 적은 색의 도트로. 10가지 룩이 음악에 맞춰 켜집니다.\n\n1월 6일 23:59(일본 시간)까지 10가지 룩 모두 누구나 사용할 수 있습니다. Back Door는 그 뒤에도 계속 무료입니다.\n\n마음에 드는 한 장을 찾으시길 바랍니다. 올해도 Beatpaper와 함께해 주셔서 감사합니다.\n\n개인정보 안내를 실제로 전달되는 내용에 맞춰 더 자세히 적었습니다(문의할 때 함께 전달되는 OS, 무료/Pro 여부, 날짜와 시간 포함). 앱이 보내는 내용은 바뀌지 않았습니다.",
+    "zh-Hans": "用点阵和少量颜色画出不眠之城。10 个造型随音乐亮起。\n\n日本时间 1 月 6 日 23:59 之前，所有人都能使用全部 10 个造型。之后 Back Door 仍然免费。\n\n希望你能找到喜欢的那一个。感谢你今年与 Beatpaper 相伴。\n\n我们把隐私说明写得更详细，与实际收到的内容保持一致（包括联系我们时一并发送的操作系统、免费版或 Pro、日期和时间）。应用发送的内容没有变化。"
+   },
+   "action": "collections"
+  },
+  {
+   "id": "collection-02-end",
+   "date": "2027-01-05",
+   "until": "2027-01-06",
+   "for": "lowres-free",
+   "minVersion": "1.10.0",
+   "title": {
+    "ja": "Low Res のショーは 1 月 6 日まで",
+    "en": "The Low Res show closes on January 6",
+    "es": "El show de Low Res termina el 6 de enero",
+    "ko": "Low Res 쇼는 1월 6일까지입니다",
+    "zh-Hans": "Low Res 大秀将于 1 月 6 日落幕"
+   },
+   "body": {
+    "ja": "10 ルック全部が開いているのは、1 月 6 日 23:59（日本時間）までです。Back Door は、このままずっと使えます。\n\nほかの 9 ルックは、Low Res だけの単品で残せるようにする予定です。準備ができたら、ここでお知らせします。",
+    "en": "All ten looks are open until January 6, 23:59 Japan time. Back Door stays with you for free.\n\nWe plan to offer Low Res on its own, so you can keep the other 9 looks. We'll tell you here when it's ready.",
+    "es": "Los diez looks están abiertos hasta el 6 de enero a las 23:59, hora de Japón. Back Door se queda contigo gratis.\n\nPensamos ofrecer Low Res por separado para que puedas conservar los otros 9 looks. Te avisaremos aquí cuando esté listo.",
+    "ko": "10가지 룩은 1월 6일 23:59(일본 시간)까지 모두 열려 있습니다. Back Door는 계속 무료로 사용할 수 있습니다.\n\n나머지 9가지 룩을 남길 수 있도록 Low Res만 따로 제공할 예정입니다. 준비되면 여기에서 알려 드리겠습니다.",
+    "zh-Hans": "全部 10 个造型开放至日本时间 1 月 6 日 23:59。Back Door 会一直免费保留。\n\n我们计划单独提供 Low Res，让你可以保留其余 9 个造型。准备好后会在这里通知你。"
+   },
+   "action": "collections"
+  },
+  {
+   "id": "collection-02-end-pro",
+   "date": "2027-01-05",
+   "until": "2027-01-06",
+   "for": "lowres-pro",
+   "minVersion": "1.10.0",
+   "title": {
+    "ja": "Low Res のショーは 1 月 6 日まで",
+    "en": "The Low Res show closes on January 6",
+    "es": "El show de Low Res termina el 6 de enero",
+    "ko": "Low Res 쇼는 1월 6일까지입니다",
+    "zh-Hans": "Low Res 大秀将于 1 月 6 日落幕"
+   },
+   "body": {
+    "ja": "10 ルック全部が開いているのは、1 月 6 日 23:59（日本時間）までです。Rainy Block は Pro に入っています。Back Door も、このままずっと使えます。\n\nほかの 8 ルックは、Low Res だけの単品で残せるようにする予定です。準備ができたら、ここでお知らせします。",
+    "en": "All ten looks are open until January 6, 23:59 Japan time. Rainy Block is part of your Pro, and Back Door stays free too.\n\nWe plan to offer Low Res on its own, so you can keep the other 8 looks. We'll tell you here when it's ready.",
+    "es": "Los diez looks están abiertos hasta el 6 de enero a las 23:59, hora de Japón. Rainy Block forma parte de tu Pro y Back Door también se queda gratis.\n\nPensamos ofrecer Low Res por separado para que puedas conservar los otros 8 looks. Te avisaremos aquí cuando esté listo.",
+    "ko": "10가지 룩은 1월 6일 23:59(일본 시간)까지 모두 열려 있습니다. Rainy Block은 Pro에 포함되어 있고, Back Door도 계속 무료입니다.\n\n나머지 8가지 룩을 남길 수 있도록 Low Res만 따로 제공할 예정입니다. 준비되면 여기에서 알려 드리겠습니다.",
+    "zh-Hans": "全部 10 个造型开放至日本时间 1 月 6 日 23:59。Rainy Block 包含在你的 Pro 中，Back Door 也会一直免费。\n\n我们计划单独提供 Low Res，让你可以保留其余 8 个造型。准备好后会在这里通知你。"
+   },
+   "action": "collections"
+  },
+  {
    "id": "newyear-2027-sale",
    "date": "2026-12-26",
    "until": "2027-01-10",
